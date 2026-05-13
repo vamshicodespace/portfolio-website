@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Godadhati Vamshi | Full Stack Developer</title>
+
+  <!-- FONTS: Syne (display) + DM Sans (body) -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+  <!-- SCROLL REVEAL -->
+  <script src="https://unpkg.com/scrollreveal"></script>
+
+  <!-- STYLESHEET -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+
+  <!-- ===== LOADER ===== -->
+  <div class="loader-wrapper" id="loader">
+    <div class="loader-inner">
+      <div class="loader-ring"></div>
+      <span class="loader-text">V</span>
+    </div>
+  </div>
+
+  <!-- ===== CURSOR ===== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- ===== SCROLL PROGRESS ===== -->
+  <div id="progress-bar"></div>
+
+
+
+
+
+
+
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo">
+      <span class="logo-bracket">&lt;</span>Vamshi<span class="logo-bracket">/&gt;</span>
+    </a>
+
+    <nav>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="navbar-actions">
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+        <i class="fa-solid fa-moon" id="theme-icon"></i>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== MOBILE MENU ===== -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#home" class="mob-link">Home</a></li>
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#skills" class="mob-link">Skills</a></li>
+      <li><a href="#projects" class="mob-link">Projects</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+    </ul>
+  </div>
+
+
+
+
+
+
+
+
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <!-- Decorative blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="grid-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for opportunities
+      </div>
+
+      <h3 class="hero-greeting">Hello, I'm</h3>
+      <h1 class="hero-name">Godadhati<br><span class="name-accent">Vamshi</span></h1>
+
+      <div class="hero-role">
+        <span class="role-prefix">—</span>
+        <span id="typing" class="typing-text"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+
+      <p class="hero-desc">
+        Passionate Full Stack Developer crafting modern, scalable web applications
+        with premium UI/UX. I transform ideas into high-performance digital
+        experiences using clean code and innovative technologies.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">
+          <i class="fa-solid fa-rocket"></i> View Projects
+        </a>
+        <a href="https://my-ott-movie-storage-123.s3.ap-south-1.amazonaws.com/Vamshi's+Details/Vamshi's+Resume/Godadhati_Vamshi_Resume.pdf"
+           target="_blank" class="btn btn-ghost">
+          <i class="fa-solid fa-file-arrow-down"></i> Download Resume
+        </a>
+      </div>
+
+      <div class="hero-social">
+        <a href="https://github.com/vamshicodespace" target="_blank" class="social-btn" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://linkedin.com/in/godadhati-vamshi" target="_blank" class="social-btn" aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="https://instagram.com/thisischintu_" target="_blank" class="social-btn" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="mailto:godadhatishankar@gmail.com" class="social-btn" aria-label="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">5+</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">3+</span>
+          <span class="stat-label">Technologies</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Passion</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-img-wrap">
+        <div class="img-ring ring-1"></div>
+        <div class="img-ring ring-2"></div>
+        <div class="img-glow"></div>
+        <img src="https://my-ott-movie-storage-123.s3.ap-south-1.amazonaws.com/Vamshi's+Details/Vamshi+photos/maaa.png"
+             alt="Godadhati Vamshi" class="hero-img">
+        <!-- Floating chips -->
+        <div class="float-chip chip-1"><i class="fab fa-react"></i> React</div>
+        <div class="float-chip chip-2"><i class="fab fa-node-js"></i> Node.js</div>
+        <div class="float-chip chip-3"><i class="fas fa-database"></i> MongoDB</div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section" id="about">
+    <div class="section-header reveal">
+      <span class="section-tag">Who I Am</span>
+      <h2 class="section-title">About <span class="grad-text">Me</span></h2>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-img-col reveal-left">
+        <div class="about-img-frame">
+          <div class="frame-corner fc-tl"></div>
+          <div class="frame-corner fc-br"></div>
+          <img src="https://my-ott-movie-storage-123.s3.ap-south-1.amazonaws.com/Vamshi's+Details/Vamshi+photos/maaa.png"
+               alt="Vamshi" class="about-img">
+          <div class="about-exp-badge">
+            <span class="exp-num">CSE</span>
+            <span class="exp-label">Student</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-text-col reveal-right">
+        <p class="about-para">
+          I'm a passionate <strong>Full Stack Developer</strong> and Computer Science Engineering
+          student dedicated to building scalable, modern, and user-focused web applications.
+          I enjoy creating high-performance digital experiences with clean code, responsive
+          design, and innovative solutions that blend functionality with premium UI/UX.
+        </p>
+        <p class="about-para">
+          Constantly exploring new technologies, I strive to develop impactful applications
+          that solve real-world problems and deliver seamless user experiences.
+        </p>
+
+        <div class="about-details">
+          <div class="detail-row">
+            <span class="detail-label"><i class="fas fa-map-marker-alt"></i> Location</span>
+            <span class="detail-val">Gujarat, India</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label"><i class="fas fa-envelope"></i> Email</span>
+            <span class="detail-val">godadhatishankar@gmail.com</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label"><i class="fas fa-circle-dot"></i> Status</span>
+            <span class="detail-val status-open"><span class="pulse-dot"></span> Open for opportunities</span>
+          </div>
+        </div>
+
+        <div class="about-cards">
+          <div class="mini-card">
+            <div class="mini-card-icon"><i class="fab fa-react"></i></div>
+            <div>
+              <h4>Frontend</h4>
+              <p>React.js, HTML5, CSS3, JS</p>
+            </div>
+          </div>
+          <div class="mini-card">
+            <div class="mini-card-icon"><i class="fab fa-node-js"></i></div>
+            <div>
+              <h4>Backend</h4>
+              <p>Node.js, Express, MongoDB</p>
+            </div>
+          </div>
+          <div class="mini-card">
+            <div class="mini-card-icon"><i class="fab fa-aws"></i></div>
+            <div>
+              <h4>Cloud</h4>
+              <p>AWS EC2, AWS S3</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+  <!-- ===== SKILLS ===== -->
+  <section class="skills section" id="skills">
+    <div class="section-header reveal">
+      <span class="section-tag">What I Know</span>
+      <h2 class="section-title">Skills & <span class="grad-text">Technologies</span></h2>
+      <div class="title-line"></div>
+    </div>
+
+    <!-- Filter tabs -->
+    <div class="skill-tabs reveal">
+      <button class="skill-tab active" data-filter="all">All</button>
+      <button class="skill-tab" data-filter="frontend">Frontend</button>
+      <button class="skill-tab" data-filter="backend">Backend</button>
+      <button class="skill-tab" data-filter="tools">Tools</button>
+    </div>
+
+    <div class="skills-grid">
+
+      <div class="skill-card" data-category="backend">
+        <div class="skill-icon-wrap"><i class="fab fa-java"></i></div>
+        <h4>Java</h4>
+        <p>Object Oriented Programming</p>
+        <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+      </div>
+
+      <div class="skill-card" data-category="backend">
+        <div class="skill-icon-wrap"><i class="fab fa-python"></i></div>
+        <h4>Python</h4>
+        <p>Backend & AI Development</p>
+        <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+      </div>
+
+      <div class="skill-card" data-category="frontend">
+        <div class="skill-icon-wrap"><i class="fab fa-js"></i></div>
+        <h4>JavaScript</h4>
+        <p>Interactive Web Apps</p>
+        <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+      </div>
+
+      <div class="skill-card" data-category="frontend">
+        <div class="skill-icon-wrap"><i class="fab fa-react"></i></div>
+        <h4>React.js</h4>
+        <p>Modern Frontend Framework</p>
+        <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+      </div>
+
+      <div class="skill-card" data-category="backend">
+        <div class="skill-icon-wrap"><i class="fab fa-node-js"></i></div>
+        <h4>Node.js</h4>
+        <p>Scalable Backend APIs</p>
+        <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+      </div>
+
+      <div class="skill-card" data-category="backend">
+        <div class="skill-icon-wrap"><i class="fas fa-database"></i></div>
+        <h4>MongoDB</h4>
+        <p>NoSQL Database</p>
+        <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+      </div>
+
+      <div class="skill-card" data-category="frontend">
+        <div class="skill-icon-wrap"><i class="fab fa-html5"></i></div>
+        <h4>HTML5</h4>
+        <p>Semantic Web Structure</p>
+        <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+      </div>
+
+      <div class="skill-card" data-category="frontend">
+        <div class="skill-icon-wrap"><i class="fab fa-css3-alt"></i></div>
+        <h4>CSS3</h4>
+        <p>Responsive UI Design</p>
+        <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+      </div>
+
+      <div class="skill-card" data-category="tools">
+        <div class="skill-icon-wrap"><i class="fab fa-github"></i></div>
+        <h4>GitHub</h4>
+        <p>Version Control & CI/CD</p>
+        <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+      </div>
+
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="projects section" id="projects">
+    <div class="section-header reveal">
+      <span class="section-tag">What I've Built</span>
+      <h2 class="section-title">Featured <span class="grad-text">Projects</span></h2>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- PROJECT 1 -->
+      <div class="project-card reveal">
+        <div class="project-img-wrap">
+          <img src="https://my-ott-movie-storage-123.s3.ap-south-1.amazonaws.com/Vamshi's+Details/Vamshi+photos/vbomma+img.png"
+               alt="OTT Streaming Website" class="project-img">
+          <div class="project-overlay">
+            <a href="https://vbomma.online" target="_blank" class="overlay-btn">
+              <i class="fas fa-external-link-alt"></i>
+            </a>
+            <a href="#" class="overlay-btn">
+              <i class="fab fa-github"></i>
+            </a>
+          </div>
+          <div class="project-number">01</div>
+        </div>
+        <div class="project-body">
+          <div class="project-meta">
+            <span class="project-tag-pill mern">MERN Stack</span>
+            <span class="project-year">2024</span>
+          </div>
+          <h3>OTT Streaming Website</h3>
+          <p>A premium free OTT streaming platform with React.js, Node.js, Express.js, REST APIs, responsive UI and modern user experience.</p>
+          <div class="tech-pills">
+            <span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span>
+          </div>
+          <div class="project-links">
+            <a href="https://vbomma.online" target="_blank" class="btn btn-primary btn-sm">
+              <i class="fas fa-globe"></i> Live Demo
+            </a>
+            <a href="#" class="btn btn-ghost btn-sm">
+              <i class="fab fa-github"></i> Source
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 2 -->
+      <div class="project-card reveal">
+        <div class="project-img-wrap">
+          <img src="https://my-ott-movie-storage-123.s3.ap-south-1.amazonaws.com/Vamshi's+Details/Vamshi+photos/Morpth+detector+img.png"
+               alt="Morph Detection System" class="project-img">
+          <div class="project-overlay">
+            <a href="#" class="overlay-btn"><i class="fas fa-external-link-alt"></i></a>
+            <a href="#" class="overlay-btn"><i class="fab fa-github"></i></a>
+          </div>
+          <div class="project-number">02</div>
+        </div>
+        <div class="project-body">
+          <div class="project-meta">
+            <span class="project-tag-pill ai">AI / ML</span>
+            <span class="project-year">2024</span>
+          </div>
+          <h3>Morph Detection System</h3>
+          <p>Built a machine learning and image processing–based solution to detect facial morphing attacks for fraud detection and identity verification. Worked in a team of 5, where I contributed to [your role: e.g., frontend development / model training / dataset preprocessing / UI design].</p>
+          <div class="tech-pills">
+            <span>Python</span><span>OpenCV</span><span>ML</span><span>Flask</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn btn-primary btn-sm">
+              <i class="fas fa-globe"></i> Live Demo
+            </a>
+            <a href="#" class="btn btn-ghost btn-sm">
+              <i class="fab fa-github"></i> Source
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+
+
+
+
+  <!-- ===== CONTACT ===== -->
+<section class="contact section" id="contact">
+  
+  <div class="section-header reveal">
+    <span class="section-tag">Say Hello</span>
+    <h2 class="section-title">Get In <span class="grad-text">Touch</span></h2>
+    <div class="title-line"></div>
+  </div>
+
+  <div class="contact-grid">
+
+    <!-- LEFT: INFO -->
+    <div class="contact-info reveal-left">
+      
+      <h3>
+        Let's Build Something<br>
+        <span class="grad-text">Amazing Together</span>
+      </h3>
+
+      <p>
+        Feel free to reach out for collaborations, freelance projects, internships,
+        or just to connect and discuss innovative ideas.
+      </p>
+
+      <div class="contact-cards">
+
+        <!-- EMAIL -->
+        <a href="mailto:godadhatishankar@gmail.com" class="c-card">
+          <div class="c-card-icon">
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+          <div class="c-card-text">
+            <span class="c-label">Email</span>
+            <span class="c-val">godadhatishankar@gmail.com</span>
+          </div>
+          <i class="fas fa-arrow-right c-arrow"></i>
+        </a>
+
+        <!-- LOCATION -->
+        <div class="c-card">
+          <div class="c-card-icon">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <div class="c-card-text">
+            <span class="c-label">Location</span>
+            <span class="c-val">Gujarat, India</span>
+          </div>
+        </div>
+
+        <!-- STATUS -->
+        <div class="c-card">
+          <div class="c-card-icon">
+            <i class="fa-solid fa-circle-check"></i>
+          </div>
+          <div class="c-card-text">
+            <span class="c-label">Availability</span>
+            <span class="c-val status-open">
+              <span class="pulse-dot"></span> Open for Opportunities
+            </span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- SOCIAL -->
+      <div class="contact-socials">
+        <a href="https://github.com/vamshicodespace" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://linkedin.com/in/godadhati-vamshi" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="https://instagram.com/thisischintu_" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-instagram"></i>
+        </a>
+      </div>
+
+    </div>
+
+    <!-- RIGHT: CONTACT FORM -->
+    <div class="contact-form-wrap reveal-right">
+
+      <form class="contact-form" id="contact-form"
+            action="https://formsubmit.co/godadhatishankar@gmail.com"
+            method="POST">
+
+        <!-- FormSubmit Settings -->
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_subject" value="New Portfolio Contact Message">
+
+        <!-- IMPORTANT: Redirect after submit -->
+        <input type="hidden" name="_next" value="https://musical-chaja-35cc09.netlify.app/#contact">
+
+        <!-- Optional: clean email template -->
+        <input type="hidden" name="_template" value="table">
+
+        <!-- NAME + EMAIL -->
+        <div class="form-row">
+
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required>
+            <span class="form-err" id="name-err"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+            <span class="form-err" id="email-err"></span>
+          </div>
+
+        </div>
+
+        <!-- SUBJECT -->
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="Project collaboration...">
+        </div>
+
+        <!-- MESSAGE -->
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5"
+                    placeholder="Tell me about your project..." required></textarea>
+          <span class="form-err" id="msg-err"></span>
+        </div>
+
+        <!-- BUTTON -->
+        <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+          <i class="fa-solid fa-paper-plane"></i>
+          <span>Send Message</span>
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+  <!-- ===== FOOTER ===== -->
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">
+          <span class="logo-bracket">&lt;</span>Vamshi<span class="logo-bracket">/&gt;</span>
+        </a>
+        <p>Full Stack Developer dedicated to crafting scalable, modern, user-focused web applications with seamless functionality and premium UI/UX.</p>
+      </div>
+
+      <div class="footer-nav">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact-col">
+        <h4>Contact</h4>
+        <p>Gujarat, India</p>
+        <a href="mailto:godadhatishankar@gmail.com">godadhatishankar@gmail.com</a>
+        <a href="tel:+919182167997">+91 91821 67997</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-socials">
+        <a href="https://github.com/vamshicodespace" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/godadhati-vamshi" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://instagram.com/thisischintu_" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="mailto:godadhatishankar@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+        <a href="tel:+919182167997"><i class="fa-solid fa-phone"></i></a>
+      </div>
+      <p class="footer-copy">© 2026 Designed & Developed by <span>Godadhati Vamshi</span></p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-top" id="back-top" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- JS -->
+  <script src="main.js"></script>
+</body>
+</html>

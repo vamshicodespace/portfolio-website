@@ -1,0 +1,43 @@
+@media(max-width:991px){
+
+  .hero{
+    flex-direction:column;
+    text-align:center;
+    padding-top:150px;
+  }
+
+  .about-container{
+    flex-direction:column;
+  }
+
+  .about-cards{
+    grid-template-columns:1fr;
+  }
+
+  
+
+  .hero-content h1{
+    font-size:50px;
+  }
+
+}
+
+@media(max-width:600px){
+
+  .hero-content h1{
+    font-size:40px;
+  }
+
+  .hero-content h2{
+    font-size:25px;
+  }
+
+  .section{
+    padding:80px 5%;
+  }
+
+  .hero-image img{
+    width:100%;
+  }
+
+}
